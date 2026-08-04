@@ -1,7 +1,9 @@
 <h1 align="center">Hi 👋, I'm Vignesh</h1>
 
 <h3 align="center">
-💻 Aspiring Software Developer | ☕ Java | ⚡ MERN Stack Developer | 🚀 Problem Solver | ✨ Python
+- 💻 Passionate Software Developer focused on Java & MERN Stack
+- 🚀 Building real-world applications with clean and scalable code
+- 🧠 Continuously improving problem-solving and DSA skills | ☕ Java | ⚡ MERN Stack Developer | 🚀 Problem Solver | ✨ Python
 </h3>
 
 <p align="center">
@@ -25,7 +27,7 @@
 
 <p align="left">
 
-<a href="www.linkedin.com/in/vignesh-vas9a7539320">
+<a href="https://www.linkedin.com/in/vignesh-vas9a7539320">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -41,8 +43,7 @@
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,js,react,nodejs,express,mongodb,mysql,git,github,vscode"/>
-
+<img src="https://skillicons.dev/icons?i=java,python,js,react,nodejs,express,mongodb,mysql,git,github,vscode,vscode"/>
 </p>
 
 ---
@@ -140,7 +141,7 @@
 
 # 💬 Quote
 
-> "Code. Learn. Build. Repeat."
+> "Dream. Code. Build. Repeat."
 
 ---
 
