@@ -56,11 +56,6 @@ I'm a Computer Science graduate and aspiring Software Developer passionate about
 
 
 <h2 align="center">⚡ Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,html,css,react,nodejs,express,mongodb,mysql,python,git,github,vscode&theme=dark" alt="Tech Stack" />
-</p>
-
 <div align="center">
 
 ### Programming Languages
