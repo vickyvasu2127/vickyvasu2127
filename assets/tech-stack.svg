@@ -1,0 +1,118 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="780" height="105"
+     viewBox="0 0 780 105">
+
+  <rect width="780" height="105" rx="18"
+        fill="#050816"/>
+
+  <g font-family="Arial,sans-serif"
+     font-size="12" font-weight="bold"
+     text-anchor="middle">
+
+    <g transform="translate(35,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="35 25;35 5;35 25"
+        dur="0.7s" begin="0s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#E76F00"/>
+      <text x="24" y="29" fill="white">JAVA</text>
+    </g>
+
+    <g transform="translate(92,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="92 25;92 5;92 25"
+        dur="0.7s" begin="0.15s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#306998"/>
+      <text x="24" y="29" fill="white">PY</text>
+    </g>
+
+    <g transform="translate(149,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="149 25;149 5;149 25"
+        dur="0.7s" begin="0.30s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#D6B600"/>
+      <text x="24" y="29" fill="#050816">JS</text>
+    </g>
+
+    <g transform="translate(206,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="206 25;206 5;206 25"
+        dur="0.7s" begin="0.45s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#E34F26"/>
+      <text x="24" y="29" fill="white">HTML</text>
+    </g>
+
+    <g transform="translate(263,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="263 25;263 5;263 25"
+        dur="0.7s" begin="0.60s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#1572B6"/>
+      <text x="24" y="29" fill="white">CSS</text>
+    </g>
+
+    <g transform="translate(320,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="320 25;320 5;320 25"
+        dur="0.7s" begin="0.75s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#087EA4"/>
+      <text x="24" y="29" fill="white">REACT</text>
+    </g>
+
+    <g transform="translate(377,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="377 25;377 5;377 25"
+        dur="0.7s" begin="0.90s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#43853D"/>
+      <text x="24" y="29" fill="white">NODE</text>
+    </g>
+
+    <g transform="translate(434,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="434 25;434 5;434 25"
+        dur="0.7s" begin="1.05s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#303030"/>
+      <text x="24" y="29" fill="white">EXP</text>
+    </g>
+
+    <g transform="translate(491,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="491 25;491 5;491 25"
+        dur="0.7s" begin="1.20s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#13AA52"/>
+      <text x="24" y="29" fill="white">MONGO</text>
+    </g>
+
+    <g transform="translate(548,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="548 25;548 5;548 25"
+        dur="0.7s" begin="1.35s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#00758F"/>
+      <text x="24" y="29" fill="white">SQL</text>
+    </g>
+
+    <g transform="translate(605,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="605 25;605 5;605 25"
+        dur="0.7s" begin="1.50s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#F05032"/>
+      <text x="24" y="29" fill="white">GIT</text>
+    </g>
+
+    <g transform="translate(662,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="662 25;662 5;662 25"
+        dur="0.7s" begin="1.65s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#24292F"/>
+      <text x="24" y="29" fill="white">GH</text>
+    </g>
+
+    <g transform="translate(719,25)">
+      <animateTransform attributeName="transform"
+        type="translate" values="719 25;719 5;719 25"
+        dur="0.7s" begin="1.80s" repeatCount="indefinite"/>
+      <rect width="48" height="48" rx="12" fill="#007ACC"/>
+      <text x="24" y="29" fill="white">VS</text>
+    </g>
+
+  </g>
+</svg>
