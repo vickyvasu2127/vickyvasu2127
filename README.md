@@ -20,13 +20,27 @@
 
 ---
 
+
 ## ⚡ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=js&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=html&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=css&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=nodejs&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=express&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=git&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=github&theme=dark" height="48" />
+<img src="https://skillicons.dev/icons?i=vscode&theme=dark" height="48" />
 
 </div>
+
 
 ---
 
@@ -78,15 +92,42 @@
 
 ---
 
-## 🏆 GitHub Trophies
+
+## 🏆 Developer Highlights
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=vickyvasu2127&theme=algolia&no-frame=true&no-bg=true&margin-w=8" width="100%" />
+<table>
+<tr>
+<td align="center" width="33%">
+  
+  <h3>💻</h3>
+  <b>Software Development</b>
+  <br/>
+  <sub>Building practical applications</sub>
+
+</td>
+<td align="center" width="33%">
+
+  <h3>⚡</h3>
+  <b>Problem Solving</b>
+  <br/>
+  <sub>Learning through coding challenges</sub>
+
+</td>
+<td align="center" width="33%">
+
+  <h3>🚀</h3>
+  <b>Continuous Learning</b>
+  <br/>
+  <sub>Exploring modern technologies</sub>
+
+</td>
+</tr>
+</table>
 
 </div>
 
----
 
 ## 📚 Currently Learning
 
