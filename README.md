@@ -47,6 +47,9 @@ I'm a Computer Science graduate and aspiring Software Developer passionate about
 
 </td>
 </tr>
+<div align="center">
+  <img src="assets/developer-card.svg" width="90%" alt="Vignesh Developer Card"/>
+</div>
 </table>
 
 ---
