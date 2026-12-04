@@ -1,196 +1,110 @@
 
-<!-- ═══════════════════════════════════════════════ -->
-<!-- VIGNESH VASUDEVAN | CYBER TECH PROFILE          -->
-<!-- ═══════════════════════════════════════════════ -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F44,100:007BFF&height=220&section=header&text=VIGNESH%20VASUDEVAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=JAVA%20%7C%20MERN%20STACK%20%7C%20SOFTWARE%20DEVELOPER&descSize=14&descAlignY=58&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0B1F3A,100:00BFFF&height=200&section=header&text=VIGNESH%20VASUDEVAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Information%20Technology%20%7C%20Aspiring%20Software%20Developer&descSize=15&descAlignY=58&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Initializing+Developer+Profile...;Building+Scalable+Applications;Learning+%7C+Coding+%7C+Building;Welcome+to+My+Digital+Workspace" />
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B18,50:102A50,100:0077B6&height=220&section=header&text=VIGNESH%20VASUDEVAN&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20JAVA%20%7C%20MERN%20STACK&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Building+Real-World+Applications;Java+%7C+MERN+Stack+%7C+Problem+Solving;Turning+Ideas+Into+Working+Solutions" />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-vickyvasu2127-0D1117?style=for-the-badge&logo=github)](https://github.com/vickyvasu2127)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Information+Technology+Enthusiast;Java+%7C+MERN+Stack+%7C+Problem+Solving;Building+Ideas+into+Reality" />
 
 </div>
 
 ---
 
+## 👨‍💻 About Me
+
+- 🎓 Information Technology graduate
+- 💡 Interested in Software Development and Full Stack Development
+- ☕ Learning Java and strengthening programming fundamentals
+- 🌐 Exploring MERN Stack and Web Technologies
+- 🧠 Improving problem-solving and Data Structures
+- 🚀 Passionate about learning, building, and exploring new technologies
+
+---
+
+## ⚡ Tech Stack
 
 <div align="center">
 
-<h2>◈ SYSTEM PROFILE</h2>
-
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-00BFFF?style=for-the-badge&labelColor=020617" />
-
-</div>
-
-<table align="center">
-<tr>
-<td width="100%">
-
-### `01 // INTRODUCTION`
-
-**Hi, I'm Vignesh Vasudevan.**
-
-Computer Science graduate and aspiring Software Developer focused on building practical, scalable and user-centric applications.
-
-</td>
-</tr>
-<tr>
-<td>
-
-### `02 // CORE INTERESTS`
-
-- ☕ Java & Object-Oriented Programming
-- 🌐 MERN Stack Development
-- 🧠 Data Structures & Algorithms
-- 🗄️ Database Management
-- 🚀 Full Stack Application Development
-
-</td>
-</tr>
-<tr>
-<td>
-
-### `03 // DEVELOPER MINDSET`
-
-`LEARN` → `BUILD` → `DEBUG` → `OPTIMIZE`
-
-**Mission:** Transform ideas into reliable software solutions through continuous learning and hands-on development.
-
-</td>
-</tr>
-</table>
-
-<h2 align="center">⚡ Tech Stack</h2>
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,python,javascript&theme=dark"/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
-
-### Backend & Database
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,js,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## 🚀 FEATURED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
+## 🚀 Featured Projects
 
 ### 🩸 Blood Bank Management System
+**Full Stack | MERN Stack**
 
-**Full Stack | MERN**
+- Developed a platform to manage blood donors and blood requests.
+- Implemented donor registration and blood availability management.
+- Worked on frontend and backend integration.
 
-A full-stack application designed to manage blood donors, blood inventory and blood requests.
-
-**Key Features**
-- Donor registration
-- Blood inventory management
-- Blood availability tracking
-- Blood request management
-- Responsive user interface
-
-**Technologies:** MongoDB, Express.js, React.js, Node.js
-
-</td>
-<td width="50%" valign="top">
+**Technologies:** MongoDB · Express.js · React.js · Node.js
 
 ### 🎓 Student Management System
-
 **Java Application**
 
-A Java-based application for managing student records using CRUD operations.
+- Developed an application to manage student records.
+- Implemented CRUD operations.
+- Applied Java and Object-Oriented Programming concepts.
 
-**Key Features**
-- Student record management
-- Create and update records
-- Delete student details
-- Object-Oriented Programming
-
-**Technology:** Java
-
-</td>
-</tr>
-</table>
+**Technologies:** Java · OOP
 
 ---
 
-## 📊 GITHUB ANALYTICS
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vickyvasu2127&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050B18&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=vickyvasu2127&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00BFFF&icon_color=00BFFF&text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vickyvasu2127&layout=compact&theme=tokyonight&hide_border=true&bg_color=050B18&title_color=00BFFF&text_color=FFFFFF"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vickyvasu2127&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00BFFF&text_color=FFFFFF" />
 
 <br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=vickyvasu2127&theme=tokyonight&hide_border=true&background=050B18&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF"/>
+<img src="https://streak-stats.demolab.com?user=vickyvasu2127&theme=tokyonight&hide_border=true&background=050816&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" />
 
 </div>
 
 ---
 
-## 🌐 CONTRIBUTION ACTIVITY
+## 🐍 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vickyvasu2127&bg_color=050B18&color=00BFFF&line=0077B6&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+<img src="https://raw.githubusercontent.com/vickyvasu2127/vickyvasu2127/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
 
 </div>
 
 ---
 
-## 🎯 CURRENTLY LEARNING
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-| Technology | Focus |
-|:---|:---|
-| ☕ Java | Programming & OOP |
-| 🌐 MERN Stack | Full Stack Development |
-| 🧠 DSA | Problem Solving |
-| 🗄️ SQL | Database Management |
-| 🐍 Python | Programming Fundamentals |
-| 🔧 Git & GitHub | Version Control |
+<img src="https://github-profile-trophy.vercel.app/?username=vickyvasu2127&theme=algolia&no-frame=true&no-bg=true&margin-w=8" width="100%" />
 
 </div>
 
 ---
 
-## 🤝 CONNECT WITH ME
+## 📚 Currently Learning
+
+- ☕ Java Programming
+- 🌐 MERN Stack Development
+- 🧩 Data Structures and Algorithms
+- 🗄️ SQL and Database Management
+- 🐍 Python Programming
+- 🔧 Git and GitHub
+
+---
+
+## 🤝 Connect With Me
 
 <div align="center">
-
-<a href="mailto:vigneshvasu6767@gmail.com">
-<img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
 <a href="https://github.com/vickyvasu2127">
-<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -199,8 +113,8 @@ A Java-based application for managing student records using CRUD operations.
 
 <div align="center">
 
-### 💡 DREAM. CODE. BUILD. REPEAT.
+### 💡 "Code. Learn. Build. Repeat."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B6,50:102A50,100:050B18&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,50:0B1F3A,100:050816&height=100&section=footer" width="100%" />
 
 </div>
