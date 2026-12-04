@@ -22,7 +22,9 @@
 
 
 ## ⚡ Tech Stack
-
+<div align="center">
+  <img src="assets/tech-stack.svg" width="100%" alt="Animated Tech Stack"/>
+</div>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=java&theme=dark" height="48" />
