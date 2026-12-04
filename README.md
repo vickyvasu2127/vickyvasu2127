@@ -105,7 +105,7 @@
 
 <a href="https://github.com/vickyvasu2127">
 <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+</a> 
 
 </div>
 
