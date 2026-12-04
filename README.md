@@ -24,43 +24,52 @@
 
 ---
 
-## 👨‍💻 ABOUT ME
 
-<table>
+<div align="center">
+
+<h2>◈ SYSTEM PROFILE</h2>
+
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_OPPORTUNITIES-00BFFF?style=for-the-badge&labelColor=020617" />
+
+</div>
+
+<table align="center">
 <tr>
-<td width="60%">
+<td width="100%">
 
-### Hi, I'm Vignesh! 👋
+### `01 // INTRODUCTION`
 
-I'm a Computer Science graduate and aspiring Software Developer passionate about building practical, scalable and user-focused applications.
+**Hi, I'm Vignesh Vasudevan.**
 
-- 💻 Interested in Software Development
-- ☕ Working with Java
-- 🌐 Exploring MERN Stack Development
-- 🧠 Improving Data Structures & Algorithms
-- 🚀 Building real-world projects
-- 🎯 Looking for Software Developer opportunities
-
-**My philosophy:** Learn continuously. Build intelligently. Improve consistently.
-
-</td>
-<td width="40%" align="center">
-
-<img src="https://img.shields.io/badge/DEVELOPER-CYBER_TECH-0077B6?style=for-the-badge&labelColor=050B18"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=java,python,js,react,nodejs,mongodb,mysql,git,github&theme=dark" width="100%"/>
+Computer Science graduate and aspiring Software Developer focused on building practical, scalable and user-centric applications.
 
 </td>
 </tr>
-<div align="center">
-  <img src="assets/developer-card.svg" width="90%" alt="Vignesh Developer Card"/>
-</div>
+<tr>
+<td>
+
+### `02 // CORE INTERESTS`
+
+- ☕ Java & Object-Oriented Programming
+- 🌐 MERN Stack Development
+- 🧠 Data Structures & Algorithms
+- 🗄️ Database Management
+- 🚀 Full Stack Application Development
+
+</td>
+</tr>
+<tr>
+<td>
+
+### `03 // DEVELOPER MINDSET`
+
+`LEARN` → `BUILD` → `DEBUG` → `OPTIMIZE`
+
+**Mission:** Transform ideas into reliable software solutions through continuous learning and hands-on development.
+
+</td>
+</tr>
 </table>
-
----
-
 
 <h2 align="center">⚡ Tech Stack</h2>
 <div align="center">
